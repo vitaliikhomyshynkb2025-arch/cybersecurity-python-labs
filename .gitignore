@@ -21,3 +21,17 @@ labs/lab03/data/*.db-*
 !labs/lab04/data/
 labs/lab04/data/*
 !labs/lab04/data/nvd_sample.json
+# Lab 5: track only the student's HTML and one reproducible result set.
+!labs/lab05/data/
+labs/lab05/data/*
+!labs/lab05/data/variant_08/
+labs/lab05/data/variant_08/*
+!labs/lab05/data/variant_08/page_1.html
+!labs/lab05/data/variant_08/page_2.html
+labs/lab05/results/*
+!labs/lab05/results/run_01/
+labs/lab05/results/run_01/*
+!labs/lab05/results/run_01/clean.csv
+!labs/lab05/results/run_01/rejected.csv
+!labs/lab05/results/run_01/group_summary.csv
+!labs/lab05/results/run_01/summary.json
